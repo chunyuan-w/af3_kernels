@@ -35,7 +35,8 @@ enum DebugTimer {
 	EW_MUL,
 	EW_ZERO,
 	MARGIN,
-	LAST_TIMER
+	LAST_TIMER,
+	CONVERT
 };
 
 extern double ifreq; // defined in init.cpp
