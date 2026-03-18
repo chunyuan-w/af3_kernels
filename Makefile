@@ -1,5 +1,5 @@
 install:
-	pip install -v .
+	pip install --no-build-isolation -v .
 
 reinstall:
 	pip uninstall -y af3_kernels
